@@ -31,7 +31,7 @@ public class No_of_turns{
                 int ar = temp[0] + diff[i][0];
                 int ac = temp[1] + diff[i][1];
 
-                while (ar<n && ar>=0 && ac<m && ac>=0 && grid[ar][ac] != 'x'){//bj Joshua D
+                while (ar<n && ar>=0 && ac<m && ac>=0 && grid[ar][ac] != 'x'){
                     if(visited[ar][ac] == -1){
                         visited[ar][ac] = visited[temp[0]][temp[1]] + 1;
                         int t[] = new int[2];
